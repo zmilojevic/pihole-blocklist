@@ -44,6 +44,9 @@
 0.0.0.0 device-provisioning.googleapis.com
 0.0.0.0 mtalk.google.com
 0.0.0.0 gcm-http.googleapis.com
+0.0.0.0 clients1.google.com
+0.0.0.0 tools.google.com
+0.0.0.0 eligibility-panelresearch.googlevideo.com
 
 # Microsoft / Firefox telemetry
 

@@ -1,0 +1,76 @@
+# LG WebOS tracking / ads / ACR
+
+0.0.0.0 lgsmartad.com
+0.0.0.0 [www.lgsmartad.com](http://www.lgsmartad.com)
+0.0.0.0 lgsmartplatform.com
+0.0.0.0 lgtvcommon.com
+0.0.0.0 lgtviot.com
+0.0.0.0 lgthinq.com
+0.0.0.0 nextlgsdp.com
+0.0.0.0 lgtvonline.lge.com
+0.0.0.0 rs.lgeapi.com
+0.0.0.0 rs.emp.lgsmartplatform.com
+0.0.0.0 rs.info.lgsmartad.com
+0.0.0.0 eic.commonpush.lgtviot.com
+0.0.0.0 eic.cdpsvc.lgtvcommon.com
+0.0.0.0 eic.recommend.lgtvcommon.com
+0.0.0.0 eic.api.lgtviot.com
+0.0.0.0 eic-connect-client.lgthinq.com
+0.0.0.0 connect-client.lgthinq.com
+0.0.0.0 he-eu-ai.lgthinq.com
+0.0.0.0 eic.wiseconfig.lgtvcommon.com
+0.0.0.0 eic.rdl.lgtvcommon.com
+0.0.0.0 eic.netflixvoice.lgtvcommon.com
+0.0.0.0 eic-gfts.nextlgsdp.com
+0.0.0.0 rs.nextlgsdp.com
+
+# Automatic Content Recognition (what you watch via HDMI)
+
+0.0.0.0 ueiwsp.com
+0.0.0.0 [www.ueiwsp.com](http://www.ueiwsp.com)
+0.0.0.0 a1744.dscw154.akamai.net
+
+# LG background analytics
+
+0.0.0.0 eic.lgtviot.com
+0.0.0.0 eic.sports.lgtviot.com
+
+# Google Android TV telemetry checks (not required)
+
+0.0.0.0 connectivitycheck.gstatic.com
+0.0.0.0 clients1.google.com
+0.0.0.0 clients3.google.com
+0.0.0.0 clients4.google.com
+0.0.0.0 device-provisioning.googleapis.com
+0.0.0.0 mtalk.google.com
+0.0.0.0 gcm-http.googleapis.com
+
+# Microsoft / Firefox telemetry
+
+0.0.0.0 mobile.events.data.microsoft.com
+0.0.0.0 self.events.data.microsoft.com
+0.0.0.0 eu-v20.events.data.microsoft.com
+0.0.0.0 teams.events.data.microsoft.com
+0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 app.pendo.io
+
+# Netflix telemetry (playback safe)
+
+0.0.0.0 customerevents.netflix.com
+0.0.0.0 ichnaea.netflix.com
+
+# Ads networks
+
+0.0.0.0 static.doubleclick.net
+
+# Amazon
+
+0.0.0.0 threeplr-a1thtagm3zyrye-0.zaz.api.amazonvideo.com
+
+# Youtube
+
+0.0.0.0 eligibility-panelresearch.googlevideo.com
+0.0.0.0 tools.google.com
+
+# hue discovery spam (only needed during pairing)
+0.0.0.0 discovery.meethue.com
